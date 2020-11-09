@@ -8,8 +8,8 @@ Time-Table-assist tool is a web based application designed using HTML, CSS and D
 This web-based application is been designed to facilitate college faculties in making time table automatically.
 
 ## 1.3 References
-https://www.writethedocs.org/guide/
-
+* https://www.writethedocs.org/guide/
+* https://www.pluralsight.com/guides/working-tables-github-markdown
 # 2. Detailed Design 
 
 Time-Table-Assist tool aims at finding/resolving the clashes that may happen due to the following:
