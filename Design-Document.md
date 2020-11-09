@@ -20,8 +20,6 @@ Time-Table-Assist tool aims at finding/resolving the clashes that may happen due
 
 ## 2.1 Architecture
 
-![App Flow](https://ibb.co/PZdcDpt)
-
 ### Components
 * Files input interface: This interface is used to select the files for course-slots data and classroom-capacity data from the local file system.
 
