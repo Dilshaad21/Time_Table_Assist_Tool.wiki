@@ -15,8 +15,8 @@ This web-based application is been designed to facilitate college faculties in m
 Time-Table-Assist tool aims at finding/resolving the clashes that may happen due to the following:
 * Courses opted by same batch of students are put in same slot.
 * Courses taught by a particular faculty are put in same slot.
+* One classroom is assigned to two or more courses at a particular time.
 * One slot is scheduled more than once in a day.
-* Total assigned hours of a course are not equal to actual hours required.
 
 
 ## 2.1 Architecture
@@ -61,7 +61,7 @@ course-slot data file and classroom-capacity data file
 > * **classroom** contains the name of the classrooms.
 > * **capacity** contain the number of students that can be accommodated.
   
-## 2.2 Performance
+## 2.2 Frameworks/Tools 
 
-* Django is used for back-end support.
-* HTML, CSS is used to design interface.  
+* Django is used for implementing the algorithm.
+* HTML, CSS and JavaScript is used for designing input and output interface.  
