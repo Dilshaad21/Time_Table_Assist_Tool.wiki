@@ -22,7 +22,7 @@ Time-Table-Assist tool aims at finding/resolving the clashes that may happen due
 
 ### Components
 * Files input interface: This interface is used to select the files for course-instructor data, basket wise data of courses and classroom-capacity data from the local file system.
-
+![output_interface](https://github.com/Dilshaad21/Time_Table_Assist_Tool/blob/master/Images/output.png)
 * Time table output interface : This interface is used to show the time table generated and the slot wise courses data to the user.
 
 ### Files 
