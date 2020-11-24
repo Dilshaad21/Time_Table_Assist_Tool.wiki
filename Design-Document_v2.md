@@ -15,8 +15,8 @@ This web-based application has been designed to aid the university and college f
 Time-Table-Assist tool aims at finding/resolving the clashes that may happen due to the following:
 * Discipline-Elective or Discipline-core course opted by same batch of students are put in same slot.
 * Two or more courses taught by a faculty are given the same slot.
+* One classroom is allocated to different courses at a time.
 * One slot is scheduled more than once in a day.
-* Total assigned hours of a course are not equal to actual hours required.
 
 ## 2.1 Architecture
 
@@ -45,15 +45,15 @@ Time-Table-Assist tool aims at finding/resolving the clashes that may happen due
 
 1. course-instructor data file :
 ###
-| S.no. | course No. | Instructor |
-| -------------- | :--------- | ----------: |
+| S.no. | Course No. | Instructor | Strength |
+| -------------- | :--------- | ----------: | ----------: |
 
 > * **course No.** contains the course code.
 > * **Instructor** contains the instructor code.
 
 2. classroom-capacity data file :
 ###
-| S.no. | class | capacity |
+| S.no. | Class | Capacity |
 | -------------- | :--------- | :--------- |
 
 > * **class** contains the name of the classrooms.
@@ -71,7 +71,10 @@ Time-Table-Assist tool aims at finding/resolving the clashes that may happen due
 > * **For ME** represents what this course is for ME (Whether Discipline core / Discipline Elective / Elective)
 > * **For CE** represents what this course is for CE (Whether Discipline core / Discipline Elective / Elective)
   
-## 2.2 Performance
+## 2.2 Algorithm
+Our algorithm is using backtracking and recursion. The algorithm is similar to algorithm used in solving Sudoku.
+First it checks if the the course can be allotted to first slot, if it is not possible to allot it to this slot then it goes over to the next  slot and checks if this slot can be given to the course, this process keeps going. If the course cannot be allotted to any slot, then we backtracks. After this the algorithm allots classrooms to courses.  
 
-* Django is used for back-end support.
-* HTML, CSS is used to design interface.  
+## 2.3 Frameworks/Tools used
+* Django is used for implementing the algorithm at the back-end.
+* HTML, CSS and JavaScript is used for making input and output interfaces.
