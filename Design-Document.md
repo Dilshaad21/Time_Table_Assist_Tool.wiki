@@ -5,7 +5,7 @@ Time-Table-assist tool is a web based application designed using HTML, CSS and D
 
 ## 1.2 Intended Audience 
 
-This web-based application is been designed to facilitate college faculties in making time table automatically by just giving basket information of the courses and course-instructor information.
+This web-based application has been designed to aid the university and college faculties to automate the otherwise time consuming and cumbersome process of making time-table by just providing the available classrooms and their seating capacities' data, data of the course instructors and the data of basket-wise courses. 
 
 ## 1.3 References
 * https://www.writethedocs.org/guide/
