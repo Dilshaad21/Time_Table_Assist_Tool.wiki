@@ -1,7 +1,7 @@
 # 1. Introduction
 
 ## 1.1 Design Overview 
-Time-Table-assist tool is a web based application designed using HTML, CSS and Django. It takes course-instructor data and basket wise data of each course from csv files located in the local file system and generates time tables if no clash occurs or else shows the corresponding error.
+Time-Table-assist tool is a web based application designed using HTML, CSS and Django. It takes three types of data viz the data of the course-instructors, the data of available classrooms and their respective seating capacities and basket wise data of each course from csv files located in the local file system and generates the time-table if no clash occurs or else shows the corresponding error.
 
 ## 1.2 Intended Audience 
 
