@@ -25,6 +25,13 @@ Time-Table-Assist tool aims at finding/resolving the clashes that may happen due
 
 * **Files input interface** : This interface is used to select the files for course-slots data and classroom-capacity data from the local file system.
 
+***
+
+![input_interface_r1](https://github.com/Dilshaad21/Time_Table_Assist_Tool/blob/master/Images/input_r1.jpg)
+
+***
+
+
 *  **Time table output interface** : This interface is used to show the time table generated to the user if no clash occurs.
 
 ### Files 
