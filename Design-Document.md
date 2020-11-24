@@ -1,11 +1,11 @@
 # 1. Introduction
 
 ## 1.1 Design Overview 
-Time-Table-assist tool is a web based application designed using HTML, CSS and Django. It takes course-slot data and classroom-capacity data from .csv files located in the local file system and generates time tables if no clash occurs.
+Time-Table-assist tool is a web based application designed using HTML, CSS and Django. It takes course-instructor data and basket wise data of each course from csv files located in the local file system and generates time tables if no clash occurs or else shows the corresponding error.
 
 ## 1.2 Intended Audience 
 
-This web-based application is been designed to facilitate college faculties in making time table automatically.
+This web-based application is been designed to facilitate college faculties in making time table automatically by just giving basket information of the courses and course-instructor information.
 
 ## 1.3 References
 * https://www.writethedocs.org/guide/
@@ -13,31 +13,51 @@ This web-based application is been designed to facilitate college faculties in m
 # 2. Detailed Design 
 
 Time-Table-Assist tool aims at finding/resolving the clashes that may happen due to the following:
-* Courses opted by same batch of students are put in same slot.
-* Courses taught by a particular faculty are put in same slot.
+* Discipline-Elective or Discipline-core course opted by same batch of students are put in same slot.
+* Two or more courses taught by a faculty are given the same slot.
 * One slot is scheduled more than once in a day.
 * Total assigned hours of a course are not equal to actual hours required.
 
 ## 2.1 Architecture
 
 ### Components
-* Files input interface: This interface is used to select the files for course-slots data and classroom-capacity data from the local file system.
+* Files input interface: This interface is used to select the files for course-instructor data, basket wise data of courses and classroom-capacity data from the local file system.
 
-* Time table output interface : This interface is used to show the time table generated to the user if no clash occurs.
+* Time table output interface : This interface is used to show the time table generated and the slot wise courses data to the user.
 
 ### Files 
-course-slot data file and classroom-capacity data file
+* course-instructor data file
+* classroom-capacity data file
+* basket wise courses data file
 
-1. course-slot data file :
+1. course-instructor data file :
 ###
-| course | faculty | slot |
+| S.no. | course No. | Instructor |
 | -------------- | :--------- | ----------: |
+
+> * **course No.** contains the course code.
+> * **Instructor** contains the instructor code.
 
 2. classroom-capacity data file :
 ###
-| classroom | capacity |
-| -------------- | :--------- |
-     
+| S.no. | class | capacity |
+| -------------- | :--------- | :--------- |
+
+> * **class** contains the name of the classrooms.
+> * **capacity** contain the number of students that can be accommodated.
+
+3. basket wise courses data file : 
+###
+| S.no. | Course No. | Semester | For CSE | For EE | For ME | For CE |
+| -------------- | :--------- | -------------- | :--------- | -------------- | :--------- | -------------- |
+
+> * **Course No.** is the code of the course.
+> * **Semester** is the semester in which that course is being offered.
+> * **For CSE** represents what this course is for CSE (Whether Discipline core / Discipline Elective / Elective)
+> * **For EE** represents what this course is for EE (Whether Discipline core / Discipline Elective / Elective)
+> * **For ME** represents what this course is for ME (Whether Discipline core / Discipline Elective / Elective)
+> * **For CE** represents what this course is for CE (Whether Discipline core / Discipline Elective / Elective)
+  
 ## 2.2 Performance
 
 * Django is used for back-end support.
